@@ -941,7 +941,7 @@ The validation process demonstrates practical application of:
 
 - [Project README](../README.md)
 - [Technical Data Dictionary](Data_Dictionary.md)
-- [Excel Portfolio Workbook](../01_Project_Workbook/Personal_Learning_Progress_2027_Portfolio.xlsx)
+- [Excel Portfolio Workbook](../01_Project_Workbook/Personal_Learning_Career_Analytics_2027_Portfolio.xlsx)
 
 ---
 
