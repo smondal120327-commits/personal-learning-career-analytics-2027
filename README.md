@@ -468,7 +468,7 @@ personal-learning-career-analytics-2027/
 
 ### Workbook Download
 
-[Download the Excel Portfolio Workbook](01_Project_Workbook/Personal_Learning_Progress_2027_Portfolio.xlsx)
+[Download Excel Portfolio Workbook](01_Project_Workbook/Personal_Learning_Career_Analytics_2027_Portfolio.xlsx)
 
 The portfolio edition uses a controlled demonstration reporting date of 31 January 2027.
 
